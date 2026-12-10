@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Site colors. Tailwind turns each one into classes like bg-night and text-accent. */
+@theme {
+  --color-night: #0a0f1a;
+  --color-ink: #cbd5e1;
+  --color-muted: #94a3b8;
+  --color-dim: #475569;
+  --color-accent: #7cc4ff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-night);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Reusable pieces. Use these class names in page.tsx. */
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-5xl px-6;
+  }
+
+  .section {
+    @apply scroll-mt-28 border-t border-white/10 py-16 sm:scroll-mt-16 sm:py-20;
+  }
+
+  .section-title {
+    @apply mb-8 text-2xl font-semibold tracking-tight text-white sm:text-3xl;
+  }
+
+  .panel {
+    @apply flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8;
+  }
+
+  .bullets {
+    @apply list-disc space-y-1.5 pl-5 marker:text-dim;
+  }
+
+  .chip {
+    @apply rounded-md border border-white/10 bg-white/[0.04] px-3 py-1 text-sm;
+  }
+
+  .btn {
+    @apply rounded-full px-6 py-3 font-medium;
+  }
+
+  .btn-primary {
+    @apply bg-accent font-semibold text-night hover:bg-white;
+  }
+
+  .btn-outline {
+    @apply border border-white/20 hover:border-white/60 hover:text-white;
+  }
+
+  .text-link {
+    @apply underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent;
+  }
 }
