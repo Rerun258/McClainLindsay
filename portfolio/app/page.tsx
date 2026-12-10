@@ -184,7 +184,7 @@ export default function Home() {
               <span className={`block ${muted}`}>Software engineer</span>
             </h1>
             <Image
-              src="/mcclainWeb.jpg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/mcclainWeb.jpg`}
               alt="McClain Lindsay"
               width={224}
               height={224}
