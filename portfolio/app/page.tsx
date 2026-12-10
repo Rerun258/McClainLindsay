@@ -7,6 +7,7 @@ import SkillRow from "./components/SkillRow";
 import Credential from "./components/Credential";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
+// test comment
 
 const sans = Geist({ subsets: ["latin"] });
 
