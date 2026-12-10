@@ -43,6 +43,12 @@ export default function Home() {
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a className="btn btn-primary" href="mailto:mj.lindsay@live.com">Email me</a>
             <a className="btn btn-outline" href="https://github.com/Rerun258">GitHub</a>
+            <a className="btn btn-outline"
+              href={`${basePath}/McClain-Lindsay-Resume.pdf`}
+              download
+            >
+              Download Resume
+            </a>
             <a className="btn btn-outline" href="https://linkedin.com/in/mcclain-lindsay">LinkedIn</a>
           </div>
         </div>
