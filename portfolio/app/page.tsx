@@ -101,14 +101,31 @@ export default function Home() {
               <li>An orbital simulation featuring the Dream Chaser spacecraft.</li>
             </Project>
 
+            <Project name="This portfolio" meta="Next.js, Tailwind CSS, GitHub Pages">
+              <li>The page you’re reading.</li>
+            </Project>
+
             <Project name="Pong²" meta="Unfinished team prototype. Godot, GDScript">
               <li>Multiplayer take on Pong for up to four players, with classic and arcade modes and power-up balls.</li>
               <li>Adjustable music, sound and timer settings. The team shared code through GitHub.</li>
             </Project>
 
-            <Project featured name="This portfolio" meta="Next.js, Tailwind CSS, GitHub Pages">
-              <li>The page you’re reading.</li>
+            <Project
+              
+              name="Receipt Tracker"
+              meta=".NET MAUI, C#. Google Gemini API, LiteDB, AWS S3 (in progress)"
+            >
+              <li>
+                Mobile app that photographs receipts and uses Google Gemini to pull out the store, date, tax, total and
+                line items as structured JSON.
+              </li>
+              <li>Resizes camera frames before upload to keep text recognition accurate while using less data.</li>
+              <li>Custom prompt logic makes the AI check the line items against the printed total.</li>
+              <li>Receipts are stored on the device in LiteDB and work offline.</li>
+              <li>Amazon S3 cloud backup is in progress and not active yet.</li>
             </Project>
+
+            
           </ul>
         </Section>
 
