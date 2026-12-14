@@ -36,7 +36,7 @@ body {
   }
 
   .section {
-    @apply scroll-mt-28 border-t border-white/10 py-16 sm:scroll-mt-16 sm:py-20;
+    @apply scroll-mt-1 border-t border-white/10 py-16 sm:scroll-mt-16 sm:py-20;
   }
 
   .section-title {
@@ -70,4 +70,7 @@ body {
   .text-link {
     @apply underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent;
   }
+  .project-link {
+  @apply rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white hover:border-white/60;
+}
 }

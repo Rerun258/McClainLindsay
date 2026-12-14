@@ -6,7 +6,7 @@ import Job from "./components/Job";
 import SkillRow from "./components/SkillRow";
 import Credential from "./components/Credential";
 import Nav from "./components/Nav";
-import Footer from "./components/Footer";
+import Footer from "./components/Footer/Footer";
 // test comment
 
 const sans = Geist({ subsets: ["latin"] });
@@ -69,25 +69,44 @@ export default function Home() {
           </div>
         </Section>
 
+
+
+{/*----------------------------------------
+Projects Section 
+----------------------------------------*/}
         <Section id="projects" title="Projects">
           <ul className="grid gap-4 md:grid-cols-2">
+            {/* ----------------------------------------
+            Steaming Detail Project 
+            ----------------------------------------*/}
             <Project
               featured
               name="Steaming Detail"
               meta="Live client site. React, Next.js App Router, Supabase, Vercel"
               href="https://steamingdetail.com"
               linkLabel="Visit steamingdetail.com"
+              github="https://github.com/Rerun258/SteamingDetail"
+              shortDescription="Website and online booking for a mobile interior-detailing business in Washington."
+              longDescription={`Includes a before-and-after gallery.Migrated from AWS Amplify to Vercel and Supabase to reduce hosting costs. This project was built with React and Next.js using the App Router, and uses Supabase for database and authentication. The site is hosted on Vercel. The project includes a booking system that allows customers to schedule appointments online, and a gallery that showcases the business's work. The migration from AWS Amplify to Vercel and Supabase was done to reduce hosting costs and improve performance.`}
             >
               <li>Website and online booking for a mobile interior-detailing business in Washington.</li>
               <li>Includes a before-and-after gallery.</li>
               <li>Migrated from AWS Amplify to Vercel and Supabase to reduce hosting costs.</li>
             </Project>
 
+
+            {/* ----------------------------------------
+            Pet Grooming Service Platform 
+            ----------------------------------------*/}
             <Project name="Pet grooming service platform" meta="Automation and API integration">
               <li>Software and automation workflows to streamline a pet grooming service.</li>
               <li>Built APIs and integrated booking, billing and notification services into one platform.</li>
             </Project>
 
+
+            {/* ----------------------------------------
+            Telemetry Packet Parser and Validation Engine 
+            ----------------------------------------*/}
             <Project name="Telemetry packet parser and validation engine" meta="Personal project in progress. C++">
               <li>Frame design so far: 0xEB90 sync word, 1-byte source ID and payloads up to 256 bytes.</li>
               <li>Currently building byte handling and the frame types.</li>
@@ -211,7 +230,7 @@ export default function Home() {
           </ul>
         </Section>
 
-        <Section id="cars" title="Off the clock">
+        <Section id="hobbies" title="Stories">
           <div className="max-w-prose space-y-4">
             <p>
               I like working on cars and did it often in high school. I’ve replaced brakes on a 2013 Ford
