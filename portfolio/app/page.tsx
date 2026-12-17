@@ -107,7 +107,11 @@ Projects Section
             {/* ----------------------------------------
             Telemetry Packet Parser and Validation Engine 
             ----------------------------------------*/}
-            <Project name="Telemetry packet parser and validation engine" meta="Personal project in progress. C++">
+            <Project 
+            name="Telemetry packet parser and validation engine" 
+            meta="Personal project in progress. C++"
+            github="https://github.com/Rerun258/telemetry-parser"
+            >
               <li>Frame design so far: 0xEB90 sync word, 1-byte source ID and payloads up to 256 bytes.</li>
               <li>Currently building byte handling and the frame types.</li>
               <li>
@@ -116,23 +120,40 @@ Projects Section
               </li>
             </Project>
 
-            <Project name="Orbital simulator" meta="Class project, BYU–Idaho CSE 235">
+            <Project name="Orbital simulator" 
+            meta="Class project, BYU–Idaho CSE 235"
+            github="https://github.com/Rerun258/Orbital-Simulator"
+            >
               <li>An orbital simulation featuring the Dream Chaser spacecraft.</li>
             </Project>
 
-            <Project name="This portfolio" meta="Next.js, Tailwind CSS, GitHub Pages">
+            <Project name="This portfolio" 
+            meta="Next.js, Tailwind CSS, GitHub Pages"
+            github="https://github.com/Rerun258/McClainLindsay"
+            >
               <li>The page you’re reading.</li>
             </Project>
 
-            <Project name="Pong²" meta="Unfinished team prototype. Godot, GDScript">
+            <Project 
+            name="Pong²" 
+            meta="Unfinished team prototype. Godot, GDScript"
+            github="https://github.com/Rerun258/Pong-2"
+            longDescription="It is a working prototype. However it was abandoned because the team made one cruioal mistake, we created the players using sprites not player objects. because of this the multiplayer functionality was not possible without refactoring in the last few weeks of the course"
+            >
               <li>Multiplayer take on Pong for up to four players, with classic and arcade modes and power-up balls.</li>
               <li>Adjustable music, sound and timer settings. The team shared code through GitHub.</li>
+              
             </Project>
 
+
+            {/* ----------------------------------------
+            Receipt Tracker
+            ---------------------------------------- */}
             <Project
               
               name="Receipt Tracker"
               meta=".NET MAUI, C#. Google Gemini API, LiteDB, AWS S3 (in progress)"
+              github="github.com/Rerun258/Receipt-Tracker"
             >
               <li>
                 Mobile app that photographs receipts and uses Google Gemini to pull out the store, date, tax, total and

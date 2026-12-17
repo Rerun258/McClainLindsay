@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Reveal from "./Revealt";
 
 type SectionProps = {
   id: string;
@@ -9,8 +10,10 @@ type SectionProps = {
 export default function Section({ id, title, children }: SectionProps) {
   return (
     <section id={id} className="section">
-      <h2 className="section-title">{title}</h2>
-      {children}
+      <Reveal>
+        <h2 className="section-title">{title}</h2>
+        {children}
+      </Reveal>
     </section>
   );
 }
