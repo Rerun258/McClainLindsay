@@ -1,1 +1,43 @@
 @reference "../../globals.css";
+
+@layer components {
+  .story {
+    @apply grid gap-3 py-8 first:pt-0 last:pb-0 md:grid-cols-[11rem_1fr] md:gap-10;
+  }
+
+  .story + .story {
+    @apply border-t border-white/10;
+  }
+
+  .story-name {
+    @apply text-lg font-semibold text-accent md:pt-1;
+  }
+
+  .story-hook {
+    @apply max-w-prose text-shadow-lg font-semibold leading-snug tracking-tight text-white;
+  }
+
+  .story-toggle {
+    @apply mt-5;
+  }
+
+  .story-summary {
+    @apply inline-flex cursor-pointer list-none items-center gap-2 text-sm text-accent;
+  }
+
+  .story-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .story-arrow {
+    @apply transition-transform;
+  }
+
+  .story-toggle[open] .story-arrow {
+    transform: rotate(90deg);
+  }
+
+  .story-body {
+    @apply mt-3 max-w-prose space-y-3;
+  }
+}

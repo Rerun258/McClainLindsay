@@ -1,12 +1,13 @@
 import Image from "next/image";
 import { Geist } from "next/font/google";
 import Section from "./components/Section";
-import Project from "./components/Project";
+import Project from "./components/projects/Project";
 import Job from "./components/Job";
 import SkillRow from "./components/SkillRow";
 import Credential from "./components/Credential";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer/Footer";
+import Story from "./components/Story/Story";
 // test comment
 
 const sans = Geist({ subsets: ["latin"] });
@@ -72,100 +73,91 @@ export default function Home() {
 
 
 {/*----------------------------------------
-Projects Section 
+Projects Section
 ----------------------------------------*/}
         <Section id="projects" title="Projects">
           <ul className="grid gap-4 md:grid-cols-2">
-            {/* ----------------------------------------
-            Steaming Detail Project 
-            ----------------------------------------*/}
             <Project
               featured
               name="Steaming Detail"
-              meta="Live client site. React, Next.js App Router, Supabase, Vercel"
+              meta="Live client site"
               href="https://steamingdetail.com"
-              linkLabel="Visit steamingdetail.com"
+              linkLabel="Visit SteamingDetail.com"
               github="https://github.com/Rerun258/SteamingDetail"
               shortDescription="Website and online booking for a mobile interior-detailing business in Washington."
-              longDescription={`Includes a before-and-after gallery.Migrated from AWS Amplify to Vercel and Supabase to reduce hosting costs. This project was built with React and Next.js using the App Router, and uses Supabase for database and authentication. The site is hosted on Vercel. The project includes a booking system that allows customers to schedule appointments online, and a gallery that showcases the business's work. The migration from AWS Amplify to Vercel and Supabase was done to reduce hosting costs and improve performance.`}
-            >
-              <li>Website and online booking for a mobile interior-detailing business in Washington.</li>
-              <li>Includes a before-and-after gallery.</li>
-              <li>Migrated from AWS Amplify to Vercel and Supabase to reduce hosting costs.</li>
-            </Project>
+              longDescription={`I designed, built and launched this site for a client who runs a mobile interior-detailing business. It's built with React and Next.js using the App Router, and uses Supabase for the database and authentication.
 
+              Customers can book appointments online, and a before-and-after gallery shows off the business's work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
+              tech={["React", "Next.js", "Supabase", "Vercel"]}
+              skills={["Full-stack", "Authentication", "Online booking", "Image gallery", "Hosting migration", "Client work"]}
+            />
 
-            {/* ----------------------------------------
-            Pet Grooming Service Platform 
-            ----------------------------------------*/}
-            <Project name="Pet grooming service platform" meta="Automation and API integration">
-              <li>Software and automation workflows to streamline a pet grooming service.</li>
-              <li>Built APIs and integrated booking, billing and notification services into one platform.</li>
-            </Project>
+            <Project
+              name="Receipt Tracker"
+              meta="Mobile app. .NET MAUI, C#"
+              github="https://github.com/Rerun258/Receipt-Tracker"
+              shortDescription="A mobile app that scans receipts with AI and saves them on your phone."
+              longDescription={`Receipt Tracker photographs a receipt, resizes the camera frame so the text stays sharp while using less data, and sends it to Google Gemini. Gemini returns the store, date, tax, total and line items as structured JSON.
 
+              A custom prompt makes the AI check the line items against the printed total to improve accuracy. Receipts are saved on the device with LiteDB, so the app works offline. Backup to Amazon S3 is in progress and isn't active yet.`}
+              tech={[".NET MAUI", "C#", "Gemini 2.5 Flash", "LiteDB", "AWS S3 (in progress)"]}
+              skills={["Prompt engineering", "Camera capture", "Offline storage", "MAUI Shell"]}
+            />
 
-            {/* ----------------------------------------
-            Telemetry Packet Parser and Validation Engine 
-            ----------------------------------------*/}
-            <Project 
-            name="Telemetry packet parser and validation engine" 
-            meta="Personal project in progress. C++"
-            github="https://github.com/Rerun258/telemetry-parser"
-            >
-              <li>Frame design so far: 0xEB90 sync word, 1-byte source ID and payloads up to 256 bytes.</li>
-              <li>Currently building byte handling and the frame types.</li>
-              <li>
-                Planned: CRC-16 validation, a state-machine parser, anomaly detection, SQLite and JSON
-                logging, and automated tests.
-              </li>
-            </Project>
+            <Project
+              name="Pet grooming service platform"
+              meta="Class project, multi-semester. .NET MAUI"
+              shortDescription="A pet grooming business app that connects booking, billing and notifications, with a focus on its Square and Supabase integration."
+              longDescription={`I developed software and automation workflows to streamline day-to-day operations for a pet grooming service. My work centered on connecting the app and its Supabase database to Square, so that booking, billing and notification services worked together in one platform.
 
-            <Project name="Orbital simulator" 
-            meta="Class project, BYU–Idaho CSE 235"
-            github="https://github.com/Rerun258/Orbital-Simulator"
-            >
-              <li>An orbital simulation featuring the Dream Chaser spacecraft.</li>
-            </Project>
+              This was meant to be a multi-semester project, handed from one class to the next so that several classes would each work on it. I built my part in .NET MAUI. Looking back, I would build it in React instead.`}
+              tech={[".NET MAUI", "C#", "Supabase", "Square"]}
+              skills={["API integration", "Payments", "Systems integration", "Workflow automation"]}
+            />
+            <Project
+              name="Telemetry packet parser and validation engine"
+              meta="Personal project in progress. C++"
+              github="https://github.com/Rerun258/telemetry-parser"
+              shortDescription="A C++ parser that finds, validates and logs binary telemetry frames. In progress."
+              longDescription={`I'm building a parser and validation engine for binary telemetry data. Each frame starts with a 0xEB90 sync word, followed by a 1-byte source ID and a payload of up to 256 bytes.
 
-            <Project name="This portfolio" 
-            meta="Next.js, Tailwind CSS, GitHub Pages"
-            github="https://github.com/Rerun258/McClainLindsay"
-            >
-              <li>The page you’re reading.</li>
-            </Project>
+              So far I've designed the frame format and I'm building the byte-handling code and frame types. Still to come: CRC-16 validation, a state-machine parser, anomaly detection, SQLite and JSON logging, and automated tests.`}
+              tech={["C++", "Visual Studio"]}
+              skills={["Binary protocols", "Frame design", "Byte handling"]}
+            />
 
-            <Project 
-            name="Pong²" 
-            meta="Unfinished team prototype. Godot, GDScript"
-            github="https://github.com/Rerun258/Pong-2"
-            longDescription="It is a working prototype. However it was abandoned because the team made one cruioal mistake, we created the players using sprites not player objects. because of this the multiplayer functionality was not possible without refactoring in the last few weeks of the course"
-            >
-              <li>Multiplayer take on Pong for up to four players, with classic and arcade modes and power-up balls.</li>
-              <li>Adjustable music, sound and timer settings. The team shared code through GitHub.</li>
-              
-            </Project>
+            <Project
+              name="Orbital simulator"
+              meta="Class project, BYU–Idaho CSE 235"
+              github="https://github.com/Rerun258/Orbital-Simulator"
+              shortDescription="An orbital simulator for the Dream Chaser spacecraft, built for a BYU–Idaho course."
+              longDescription="The teacher gave us half of everything except the code itself. We were able to canabilize from previouse projects (mainly the physics like angular, acceleration, vectors etc.) but we built the code for each satilight. The base class Satellite was built with polymorphism and inheritance in mind. The project was built in C++ using Visual Studio. "
+              tech={[ "Physics", "C++", "Visual Studio"]}
+              skills={["C++","Unit testing", "OOP"]}
+            />
 
+            <Project
+              name="Pong²"
+              meta="Unfinished team prototype. Godot, GDScript"
+              github="https://github.com/Rerun258/Pong-2"
+              shortDescription="A Godot team prototype of a four-player Pong with classic and arcade modes. Unfinished."
+              longDescription={`Our team built a Pong game in Godot with classic and arcade modes, power-up balls, and adjustable music, sound and timer settings. We planned for up to four players and shared the code through GitHub.
 
-            {/* ----------------------------------------
-            Receipt Tracker
-            ---------------------------------------- */}
+              The prototype works, but we stopped development because of one key mistake: we built the players as sprites instead of player objects. Multiplayer couldn't work without refactoring, and by the time we found out only a few weeks were left in the course. The lesson I took from it is to settle a game's core structure before building features on top of it.`}
+              tech={["Godot", "GDScript", "GitHub"]}
+              skills={["Team Git workflow", "Game design", "Object structure"]}
+            />
+
             <Project
               
-              name="Receipt Tracker"
-              meta=".NET MAUI, C#. Google Gemini API, LiteDB, AWS S3 (in progress)"
-              github="github.com/Rerun258/Receipt-Tracker"
-            >
-              <li>
-                Mobile app that photographs receipts and uses Google Gemini to pull out the store, date, tax, total and
-                line items as structured JSON.
-              </li>
-              <li>Resizes camera frames before upload to keep text recognition accurate while using less data.</li>
-              <li>Custom prompt logic makes the AI check the line items against the printed total.</li>
-              <li>Receipts are stored on the device in LiteDB and work offline.</li>
-              <li>Amazon S3 cloud backup is in progress and not active yet.</li>
-            </Project>
-
-            
+              name="This portfolio"
+              meta="Next.js, Tailwind CSS, GitHub Pages"
+              github="https://github.com/Rerun258/McClainLindsay"
+              shortDescription="The site you're reading, built with Next.js and Tailwind CSS and hosted on GitHub Pages."
+              longDescription="I built this portfolio as a statically exported Next.js site styled with Tailwind CSS. The content is split into reusable React components, and a GitHub Actions workflow builds and publishes the site to GitHub Pages whenever I push changes."
+              tech={["Next.js", "React", "TypeScript", "Tailwind CSS", "GitHub Actions"]}
+              skills={["Static export", "Reusable components", "Responsive layout", "CI/CD"]}
+            />
           </ul>
         </Section>
 
@@ -251,16 +243,40 @@ Projects Section
           </ul>
         </Section>
 
-        <Section id="hobbies" title="Stories">
-          <div className="max-w-prose space-y-4">
-            <p>
-              I like working on cars and did it often in high school. I’ve replaced brakes on a 2013 Ford
-              Taurus, 1997 Ford F-150, 2009 Honda Accord, 2009 Kia Sedona and 2009 Ford Escape.
-            </p>
-            <p>
-              I once changed the spark plugs on that Escape in an O’Reilly parking lot in Smelterville,
-              Idaho, on a drive from Rexburg to Ferndale.
-            </p>
+        <Section id="hobbies" title="Experiences and Hobbies" >
+          <div>
+            <Story
+              name="Smelterville, Idaho"
+              shortDescription="Stuck in Smelterville with engine trouble. I needed to do engine work before going over the Cascade mountains to get home."
+              longDescription={`On my way back from school I had just gotten fuel and saw my check engine light was on. Knowing I had a drive over the Cascade mountains, I decided to check the light before continuing. Glad I did. I had a cylinder misfire code.
+
+              Knowing that if my engine got worse with misfiring I could break down on the pass, I decided to be preemptive about it and found the closest O'Reilly Auto Parts. After waiting 4 hours just to touch the engine, I changed the spark plugs right there in the O'Reilly parking lot.
+
+              My ability to adapt to unexpected situations has been a valuable skill. I take things as they are and try to change the situation if needed or possible.`}
+            />
+
+            
+            <Story
+              name="Taking Initiative When a Teammate Went Silent"
+              shortDescription="In a two-person online class project, my teammate became unreachable for a week, so I completed his portion to keep us on schedule."
+              longDescription="Our two-person team met weekly for an online class. One week my teammate stopped responding, and I didn't know why. We still had a deliverable due that week.
+
+              Rather than wait, I took on his portion of the work in addition to mine, so we would not be late or have everything pile up at the end of the week. When I later learned he had been dealing with a personal emergency, I was glad I had acted instead of waiting.
+
+              I learned to take initiative and stay proactive in team settings. When a deadline is on the line, it doesn't matter whose fault the delay is: late is still late. Even when a task is someone else's responsibility, I can keep the project moving. You never know what a teammate is going through, and helping out is always worth it."
+            />
+
+            <Story
+              name="Pong^2: Planning Before Building"
+              shortDescription="Our team built Pong^2's features before planning its structure. When we later tried to add online multiplayer, we had to scale the project back."
+              longDescription="Pong^2 was a team project built in Godot. We built the players as basic objects that responded to local controller input, without planning the game's overall structure first.
+
+              When we tried to add multiplayer across multiple devices, it didn't work. Our objects weren't true player objects, so a button press on one device never reached the correct player.
+
+              Fixing this required a major refactor of the whole codebase, and only a couple of weeks were left in the semester. We decided to keep the game on a single computer, which was the realistic choice for our deadline. It is still a fun game to play.
+
+              The lesson I took away: plan the architecture before building features, especially for something like multiplayer that touches the whole design. A little upfront planning would have saved us a major rewrite. For my first project in Godot, it was a great learning experience."
+            />
           </div>
         </Section>
       </main>

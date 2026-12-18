@@ -1,17 +1,37 @@
+import "./styles.css";
+
 type StoryProps = {
   name: string;
-  story: string;
+  shortDescription: string;
+  longDescription?: string;
 };
 
-export default function Story({ name, story }: StoryProps) {
+export default function Story({ name, shortDescription, longDescription }: StoryProps) {
   return (
-    <li>
-      <h3 className="text-xl font-semibold text-white">{name}</h3>
-      <div className="mt-2 max-w-prose space-y-3">
-        {story.split("\n\n").map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
+    <article className="story">
+      <h3 className="story-name">{name}</h3>
+      <div>
+        <p className="story-hook">{shortDescription}</p>
+
+        {longDescription && (
+          <details className="story-toggle">
+            <summary className="story-summary">
+              Read the story
+              <span aria-hidden className="story-arrow">
+                ›
+              </span>
+            </summary>
+            <div className="story-body">
+              {longDescription
+              .split(/\n\s*\n/)
+              .map((paragraph) => paragraph.trim())
+              .map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+          </details>
+        )}
       </div>
-    </li>
+    </article>
   );
 }

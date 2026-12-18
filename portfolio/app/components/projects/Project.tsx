@@ -1,5 +1,3 @@
-import type { ReactNode } from "react";
-
 type ProjectProps = {
   name: string;
   meta: string;
@@ -7,10 +5,11 @@ type ProjectProps = {
   href?: string;
   github?: string;
   linkLabel?: string;
-  children?: ReactNode;
   video?: string;
   shortDescription?: string;
   longDescription?: string;
+  tech?: string[];
+  skills?: string[];
 };
 
 export default function Project({
@@ -20,10 +19,11 @@ export default function Project({
   href,
   github,
   linkLabel,
-  children,
   video,
   shortDescription,
   longDescription,
+  tech,
+  skills,
 }: ProjectProps) {
   return (
     <li className={`panel ${featured ? "md:col-span-2" : ""}`}>
@@ -34,10 +34,28 @@ export default function Project({
 
       {shortDescription && <p className="mt-4 max-w-prose">{shortDescription}</p>}
 
-      {children && <ul className="bullets mt-4">{children}</ul>}
+      {tech && tech.length > 0 && (
+        <ul aria-label="Technologies" className="mt-5 flex flex-wrap gap-2">
+          {tech.map((item) => (
+            <li key={item} className="chip chip-tech">
+              {item}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {skills && skills.length > 0 && (
+        <ul aria-label="Skills" className="mt-2 flex flex-wrap gap-2">
+          {skills.map((item) => (
+            <li key={item} className="chip">
+              {item}
+            </li>
+          ))}
+        </ul>
+      )}
 
       {longDescription && (
-        <details className="mt-4">
+        <details className="mt-5">
           <summary className="cursor-pointer text-sm text-accent">More about this project</summary>
           <div className="mt-3 max-w-prose space-y-3">
             {longDescription.split("\n\n").map((paragraph) => (

@@ -1,0 +1,5 @@
+@reference "../../globals.css";
+
+.chip-tech {
+  @apply border-accent/40 bg-accent/10 font-medium text-accent hover:border-accent;
+}

@@ -63,7 +63,7 @@ body {
   }
 
   .panel {
-    @apply flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8;
+    @apply flex flex-col rounded-2xl border border-white/10 bg-white/3 p-6 sm:p-8;
   }
 
   .bullets {
@@ -71,7 +71,7 @@ body {
   }
 
   .chip {
-    @apply rounded-md border border-white/10 bg-white/[0.04] px-3 py-1 text-sm;
+    @apply rounded-md border border-white/10 bg-white/4 px-3 py-1 text-sm;
   }
 
   .btn {
