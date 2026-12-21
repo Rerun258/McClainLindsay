@@ -80,7 +80,7 @@ Projects Section
             <Project
               featured
               name="Steaming Detail"
-              meta="Live client site"
+              meta="Live site"
               href="https://steamingdetail.com"
               linkLabel="Visit SteamingDetail.com"
               github="https://github.com/Rerun258/SteamingDetail"
@@ -89,7 +89,7 @@ Projects Section
 
               Customers can book appointments online, and a before-and-after gallery shows off the business's work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
               tech={["React", "Next.js", "Supabase", "Vercel"]}
-              skills={["Full-stack", "Authentication", "Online booking", "Image gallery", "Hosting migration", "Client work"]}
+              skills={["Full-stack", "Authentication", "Online booking", "Image gallery", "Hosting migration"]}
             />
 
             <Project
@@ -130,6 +130,7 @@ Projects Section
               name="Orbital simulator"
               meta="Class project, BYU–Idaho CSE 235"
               github="https://github.com/Rerun258/Orbital-Simulator"
+              video="https://www.youtube.com/watch?v=3H13_XZkjQA"
               shortDescription="An orbital simulator for the Dream Chaser spacecraft, built for a BYU–Idaho course."
               longDescription="The teacher gave us half of everything except the code itself. We were able to canabilize from previouse projects (mainly the physics like angular, acceleration, vectors etc.) but we built the code for each satilight. The base class Satellite was built with polymorphism and inheritance in mind. The project was built in C++ using Visual Studio. "
               tech={[ "Physics", "C++", "Visual Studio"]}
