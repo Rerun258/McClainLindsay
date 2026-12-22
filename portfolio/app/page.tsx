@@ -8,6 +8,7 @@ import Credential from "./components/Credential";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer/Footer";
 import Story from "./components/Story/Story";
+// test comment
 
 const sans = Geist({ subsets: ["latin"] });
 
@@ -38,7 +39,7 @@ export default function Home() {
             />
           </div>
           <p className="mt-8 max-w-xl text-lg">
-            Software engineering graduate looking for application, full-stack and automation roles. Based in
+            Software engineering graduate looking for application and full-stack development roles. Based in
             Washington and willing to relocate.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -62,10 +63,9 @@ export default function Home() {
               practice.
             </p>
             <p>
-              I built and launched a React and Next.js booking site as a portfolio project, and developed
-              API-driven automation software for a pet grooming client as a multi-semester class project.
-              My other work has been safety-focused and deadline-driven, and has included training and
-              leading others.
+              I designed, built and launched a React and Next.js application for a client business, and
+              developed API-driven automation software for a pet grooming service. My other work has been
+              safety-focused and deadline-driven, and has included training and leading others.
             </p>
           </div>
         </Section>
@@ -78,16 +78,16 @@ Projects Section
         <Section id="projects" title="Projects">
           <ul className="grid gap-4 md:grid-cols-2">
             <Project
-              
+              featured
               name="Steaming Detail"
-              meta="Live portfolio project"
+              meta="Live site"
               href="https://steamingdetail.com"
               linkLabel="Visit SteamingDetail.com"
               github="https://github.com/Rerun258/SteamingDetail"
-              shortDescription="A booking website for a mobile interior-detailing business, built as a portfolio project."
-              longDescription={`I designed, built and launched this site as a portfolio project, modeled on a mobile interior-detailing business. It's built with React and Next.js using the App Router, and uses Supabase for the database and authentication.
+              shortDescription="Website and online booking for a mobile interior-detailing business in Washington."
+              longDescription={`I designed, built and launched this site for a client who runs a mobile interior-detailing business. It's built with React and Next.js using the App Router, and uses Supabase for the database and authentication.
 
-              Visitors can book appointments online, and a before-and-after gallery shows off the work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
+              Customers can book appointments online, and a before-and-after gallery shows off the business's work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
               tech={["React", "Next.js", "Supabase", "Vercel"]}
               skills={["Full-stack", "Authentication", "Online booking", "Image gallery", "Hosting migration"]}
             />
@@ -106,15 +106,25 @@ Projects Section
 
             <Project
               name="Pet grooming service platform"
-              meta="Class project with a client, multi-semester. .NET MAUI"
+              meta="Class project, multi-semester. .NET MAUI"
               shortDescription="A pet grooming business app that connects booking, billing and notifications, with a focus on its Square and Supabase integration."
-              longDescription={`This was a multi-semester class project built for a real pet grooming business. I developed software and automation workflows to streamline its day-to-day operations. My work centered on connecting the app and its Supabase database to Square, so that booking, billing and notification services worked together in one platform.
+              longDescription={`I developed software and automation workflows to streamline day-to-day operations for a pet grooming service. My work centered on connecting the app and its Supabase database to Square, so that booking, billing and notification services worked together in one platform.
 
-              The project was meant to be handed from one class to the next, so several classes would each work on it. I built my part in .NET MAUI. Looking back, I would build it in React instead.`}
+              This was meant to be a multi-semester project, handed from one class to the next so that several classes would each work on it. I built my part in .NET MAUI. Looking back, I would build it in React instead.`}
               tech={[".NET MAUI", "C#", "Supabase", "Square"]}
               skills={["API integration", "Payments", "Systems integration", "Workflow automation"]}
             />
-            
+            <Project
+              name="Telemetry packet parser and validation engine"
+              meta="Personal project in progress. C++"
+              github="https://github.com/Rerun258/telemetry-parser"
+              shortDescription="A C++ parser that finds, validates and logs binary telemetry frames. In progress."
+              longDescription={`I'm building a parser and validation engine for binary telemetry data. Each frame starts with a 0xEB90 sync word, followed by a 1-byte source ID and a payload of up to 256 bytes.
+
+              So far I've designed the frame format and I'm building the byte-handling code and frame types. Still to come: CRC-16 validation, a state-machine parser, anomaly detection, SQLite and JSON logging, and automated tests.`}
+              tech={["C++", "Visual Studio"]}
+              skills={["Binary protocols", "Frame design", "Byte handling"]}
+            />
 
             <Project
               name="Orbital simulator"
@@ -122,7 +132,7 @@ Projects Section
               github="https://github.com/Rerun258/Orbital-Simulator"
               video="https://www.youtube.com/watch?v=3H13_XZkjQA"
               shortDescription="An orbital simulator for the Dream Chaser spacecraft, built for a BYU–Idaho course."
-              longDescription="The instructor supplied the project framework, and we wrote the code for each satellite. We reused physics code from earlier projects (angular motion, acceleration, vectors) and built a base Satellite class around inheritance and polymorphism. The simulator is written in C++ in Visual Studio."
+              longDescription="The teacher gave us half of everything except the code itself. We were able to canabilize from previouse projects (mainly the physics like angular, acceleration, vectors etc.) but we built the code for each satilight. The base class Satellite was built with polymorphism and inheritance in mind. The project was built in C++ using Visual Studio. "
               tech={[ "Physics", "C++", "Visual Studio"]}
               skills={["C++","Unit testing", "OOP"]}
             />
@@ -202,13 +212,12 @@ Projects Section
 
         <Section id="skills" title="Skills">
           <dl className="space-y-6">
-            <SkillRow label="Languages" items={["C++", "C#", "Python", "TypeScript", "HTML", "CSS"]} />
+            <SkillRow label="Languages" items={["C++", "C#", "Python", "HTML", "CSS"]} />
             <SkillRow
               label="Frameworks and platforms"
-              items={["React", "Next.js", "Supabase", "Vercel", "AWS Amplify", ".NET MAUI"]}
+              items={["React", "Next.js", "Supabase", "Vercel", "AWS Amplify", ".NET MAUI", "Xamarin"]}
             />
-            <SkillRow label="Tools" items={["Git", "GitHub", "GitHub Actions", "Visual Studio", "Visual Studio Code"]} />
-            <SkillRow label="Automation" items={["API integration", "Workflow automation", "CI/CD"]} />
+            <SkillRow label="Tools" items={["Git", "GitHub", "Visual Studio", "Visual Studio Code"]} />
             <SkillRow
               label="Data structures"
               items={["Binary search trees", "Singly and doubly linked lists", "Custom algorithms"]}
@@ -253,7 +262,7 @@ Projects Section
               shortDescription="In a two-person online class project, my teammate became unreachable for a week, so I completed his portion to keep us on schedule."
               longDescription="Our two-person team met weekly for an online class. One week my teammate stopped responding, and I didn't know why. We still had a deliverable due that week.
 
-              Rather than wait, I took on his portion of the work in addition to mine, so we would not be late or have everything pile up at the end of the week. When I later learned he had a good reason, I was glad I had acted instead of waiting.
+              Rather than wait, I took on his portion of the work in addition to mine, so we would not be late or have everything pile up at the end of the week. When I later learned he had been dealing with a personal emergency, I was glad I had acted instead of waiting.
 
               I learned to take initiative and stay proactive in team settings. When a deadline is on the line, it doesn't matter whose fault the delay is: late is still late. Even when a task is someone else's responsibility, I can keep the project moving. You never know what a teammate is going through, and helping out is always worth it."
             />
