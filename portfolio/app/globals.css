@@ -48,6 +48,18 @@ body {
   }
 }
 
+/* Split button styles for resume upload */
+.split-left {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.split-right {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  margin-left: -1px; /* overlaps the shared border */
+}
+
 /* Reusable pieces. Use these class names in page.tsx. */
 @layer components {
   .wrap {
@@ -79,7 +91,7 @@ body {
   }
 
   .btn-primary {
-    @apply bg-accent font-semibold text-night hover:bg-white;
+    @apply bg-accent font-semibold text-night hover:bg-white border ;
   }
 
   .btn-outline {

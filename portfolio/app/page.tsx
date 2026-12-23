@@ -43,14 +43,25 @@ export default function Home() {
             Washington and willing to relocate.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <a className="btn btn-primary" href="mailto:mj.lindsay@live.com">Email me</a>
-            <a className="btn btn-outline" href="https://github.com/Rerun258">GitHub</a>
-            <a className="btn btn-outline"
+            <div className="inline-flex">
+            <a
+              className="btn btn-primary split-left "
               href={`${basePath}/McClain-Lindsay-Resume.pdf`}
               download
             >
               Download Resume
             </a>
+            <a
+              className="btn btn-primary split-right"
+              href={`${basePath}/McClain-Lindsay-Resume.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Resume
+            </a>
+          </div>
+            <a className="btn btn-outline" href="mailto:mj.lindsay@live.com">Email me</a>
+            <a className="btn btn-outline" href="https://github.com/Rerun258">GitHub</a>
             <a className="btn btn-outline" href="https://linkedin.com/in/mcclain-lindsay">LinkedIn</a>
           </div>
         </div>
@@ -114,17 +125,7 @@ Projects Section
               tech={[".NET MAUI", "C#", "Supabase", "Square"]}
               skills={["API integration", "Payments", "Systems integration", "Workflow automation"]}
             />
-            <Project
-              name="Telemetry packet parser and validation engine"
-              meta="Personal project in progress. C++"
-              github="https://github.com/Rerun258/telemetry-parser"
-              shortDescription="A C++ parser that finds, validates and logs binary telemetry frames. In progress."
-              longDescription={`I'm building a parser and validation engine for binary telemetry data. Each frame starts with a 0xEB90 sync word, followed by a 1-byte source ID and a payload of up to 256 bytes.
-
-              So far I've designed the frame format and I'm building the byte-handling code and frame types. Still to come: CRC-16 validation, a state-machine parser, anomaly detection, SQLite and JSON logging, and automated tests.`}
-              tech={["C++", "Visual Studio"]}
-              skills={["Binary protocols", "Frame design", "Byte handling"]}
-            />
+            
 
             <Project
               name="Orbital simulator"
