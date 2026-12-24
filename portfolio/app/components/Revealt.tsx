@@ -17,7 +17,7 @@ export default function Reveal({ children }: { children: ReactNode }) {
           observer.disconnect();
         }
       },
-      { threshold: 0, rootMargin: "0px 0px -15% 0px" }
+      { threshold: 0, rootMargin: "0px 0px -10% 0px" }
     );
 
     observer.observe(el);

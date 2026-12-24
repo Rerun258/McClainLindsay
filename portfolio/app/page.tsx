@@ -8,15 +8,13 @@ import Credential from "./components/Credential";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer/Footer";
 import Story from "./components/Story/Story";
-// test comment
 
 const sans = Geist({ subsets: ["latin"] });
 
 // Set in next.config.ts so the photo works under /McClainLindsay on GitHub Pages
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-/* ---------- The page ---------- 
-test*/
+/* ---------- The page ---------- */
 
 export default function Home() {
   return (
@@ -75,9 +73,10 @@ export default function Home() {
               practice.
             </p>
             <p>
-              I designed, built and launched a React and Next.js application for a client business, and
-              developed API-driven automation software for a pet grooming service. My other work has been
-              safety-focused and deadline-driven, and has included training and leading others.
+              I designed, built and launched a React and Next.js booking site as a portfolio project, and
+              worked on a multi-semester team project for a real pet grooming business, where I connected the
+              app and database to Square. My other work has been safety-focused and deadline-driven, and has
+              included training and leading others.
             </p>
           </div>
         </Section>
@@ -96,10 +95,10 @@ Projects Section
               href="https://steamingdetail.com"
               linkLabel="Visit SteamingDetail.com"
               github="https://github.com/Rerun258/SteamingDetail"
-              shortDescription="Website and online booking for a mobile interior-detailing business in Washington."
-              longDescription={`I designed, built and launched this site for a client who runs a mobile interior-detailing business. It's built with React and Next.js using the App Router, and uses Supabase for the database and authentication.
+              shortDescription="A website with online booking for a mobile interior-detailing business, built as my own portfolio project."
+              longDescription={`I designed, built and launched this booking site as my own portfolio project for a mobile interior-detailing business. It's built with React and Next.js using the App Router, and uses Supabase for the database and authentication.
 
-              Customers can book appointments online, and a before-and-after gallery shows off the business's work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
+              Customers can book appointments online, and a before-and-after gallery shows off the detailing work. The site started on AWS Amplify. I later moved it to Vercel and Supabase to cut hosting costs.`}
               tech={["React", "Next.js", "Supabase", "Vercel"]}
               skills={["Full-stack", "Authentication", "Online booking", "Image gallery", "Hosting migration"]}
             />
@@ -117,10 +116,10 @@ Projects Section
             />
 
             <Project
-              name="Pet grooming service platform"
-              meta="Class project, multi-semester. .NET MAUI"
+              name="Spaws Grooming App"
+              meta="Class project for a real client, multi-semester. .NET MAUI"
               shortDescription="A pet grooming business app that connects booking, billing and notifications, with a focus on its Square and Supabase integration."
-              longDescription={`I developed software and automation workflows to streamline day-to-day operations for a pet grooming service. My work centered on connecting the app and its Supabase database to Square, so that booking, billing and notification services worked together in one platform.
+              longDescription={`I developed software and automation workflows to streamline day-to-day operations for a pet grooming business, a real client. I served as Scrum Master and Product Owner/Project Manager on the team. My work centered on connecting the app and its Supabase database to Square, so that booking, billing and notification services worked together in one platform.
 
               This was meant to be a multi-semester project, handed from one class to the next so that several classes would each work on it. I built my part in .NET MAUI. Looking back, I would build it in React instead.`}
               tech={[".NET MAUI", "C#", "Supabase", "Square"]}
@@ -134,7 +133,7 @@ Projects Section
               github="https://github.com/Rerun258/Orbital-Simulator"
               video="https://www.youtube.com/watch?v=3H13_XZkjQA"
               shortDescription="An orbital simulator for the Dream Chaser spacecraft, built for a BYU–Idaho course."
-              longDescription="The teacher gave us half of everything except the code itself. We were able to canabilize from previouse projects (mainly the physics like angular, acceleration, vectors etc.) but we built the code for each satilight. The base class Satellite was built with polymorphism and inheritance in mind. The project was built in C++ using Visual Studio. "
+              longDescription="The instructor gave us part of the project, but not the code itself. We reused physics code from previous projects (angular motion, acceleration, vectors) and wrote the code for each satellite ourselves. The base Satellite class was designed around inheritance and polymorphism. The project was built in C++ using Visual Studio."
               tech={[ "Physics", "C++", "Visual Studio"]}
               skills={["C++","Unit testing", "OOP"]}
             />
@@ -174,14 +173,14 @@ Projects Section
             >
               <li>Drive a Rivian electric delivery van, completing 120 to 200 stops per shift.</li>
               <li>Promoted to driver trainer. Coach new hires one-on-one on safety, route execution and delivery protocols.</li>
-              <li>Recognized as Driver of the Month for safety and performance.</li>
+              <li><b className="text-white">Recognized as Driver of the Month for safety and performance.</b></li>
               <li>Started this job while finishing my degree online.</li>
             </Job>
 
             <Job role="Warehouse picker" place="Walton Beverage, Ferndale, WA" dates="Nov 2021 to Dec 2024">
               <li>Picked and stacked soda, water, ice, CO2 and beer orders for trucks serving multiple counties.</li>
-              <li>Completed a 92-case Walmart order of 24-packs in about 15 minutes.</li>
-              <li>Supported about 5 route trucks (some taking 20+ pallets a day), 3 to 4 side-load trucks and 3 vending trucks.</li>
+              <li>Completed a 96-case Walmart order of 24-packs in about 15 minutes.</li>
+              <li>Supported about 5-7 route trucks (some taking 20+ pallets a day), 3 to 4 side-load trucks and 3 vending trucks.</li>
               <li>Returned during school breaks through a severe staffing shortage to help meet daily load deadlines.</li>
             </Job>
 
@@ -214,12 +213,12 @@ Projects Section
 
         <Section id="skills" title="Skills">
           <dl className="space-y-6">
-            <SkillRow label="Languages" items={["C++", "C#", "Python", "HTML", "CSS"]} />
+            <SkillRow label="Languages" items={["C++", "C#", "Python", "TypeScript", "HTML", "CSS"]} />
             <SkillRow
               label="Frameworks and platforms"
-              items={["React", "Next.js", "Supabase", "Vercel", "AWS Amplify", ".NET MAUI", "Xamarin"]}
+              items={["React", "Next.js", "Supabase", "Vercel", "AWS", ".NET MAUI", "Xamarin"]}
             />
-            <SkillRow label="Tools" items={["Git", "GitHub", "Visual Studio", "Visual Studio Code"]} />
+            <SkillRow label="Tools" items={["Git", "GitHub", "GitHub Actions", "Visual Studio", "Visual Studio Code"]} />
             <SkillRow
               label="Data structures"
               items={["Binary search trees", "Singly and doubly linked lists", "Custom algorithms"]}
@@ -251,7 +250,7 @@ Projects Section
             <Story
               name="Smelterville, Idaho"
               shortDescription="Stuck in Smelterville with engine trouble. I needed to do engine work before going over the Cascade mountains to get home."
-              longDescription={`On my way back from school I had just gotten fuel and saw my check engine light was on. Knowing I had a drive over the Cascade mountains, I decided to check the light before continuing. Glad I did. I had a cylinder misfire code.
+              longDescription={`On my way back from school I had just gotten fuel and saw my check engine light was on. Knowing I had a drive over the Cascade mountains, I decided to check the light before continuing. I'm glad I did: I had a cylinder misfire code.
 
               Knowing that if my engine got worse with misfiring I could break down on the pass, I decided to be preemptive about it and found the closest O'Reilly Auto Parts. After waiting 4 hours just to touch the engine, I changed the spark plugs right there in the O'Reilly parking lot.
 
@@ -270,9 +269,9 @@ Projects Section
             />
 
             <Story
-              name="Pong^2: Planning Before Building"
-              shortDescription="Our team built Pong^2's features before planning its structure. When we later tried to add online multiplayer, we had to scale the project back."
-              longDescription="Pong^2 was a team project built in Godot. We built the players as basic objects that responded to local controller input, without planning the game's overall structure first.
+              name="Pong²: Planning Before Building"
+              shortDescription="Our team built Pong²'s features before planning its structure. When we later tried to add multiplayer across devices, we had to scale the project back."
+              longDescription="Pong² was a team project built in Godot. We built the players as sprites that responded to local controller input, not as true player objects, without planning the game's overall structure first.
 
               When we tried to add multiplayer across multiple devices, it didn't work. Our objects weren't true player objects, so a button press on one device never reached the correct player.
 
