@@ -15,7 +15,8 @@ const sans = Geist({ subsets: ["latin"] });
 // Set in next.config.ts so the photo works under /McClainLindsay on GitHub Pages
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-/* ---------- The page ---------- */
+/* ---------- The page ---------- 
+test*/
 
 export default function Home() {
   return (
