@@ -8,6 +8,7 @@ import Credential from "./components/Credential";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer/Footer";
 import Story from "./components/Story/Story";
+import ReadMore from "./components/ReadMore";
 
 const sans = Geist({ subsets: ["latin"] });
 
@@ -66,19 +67,65 @@ export default function Home() {
         </div>
 
         <Section id="about" title="About">
-          <div className="grid gap-6 text-lg md:grid-cols-2 md:gap-10">
+          <ReadMore
+            more={
+              <>
+                <p>
+                  I care about being someone a team can count on. I hold myself to being on time without
+                  excuses, I help teammates who are falling behind once my own work is done, and I would
+                  rather take initiative than wait. When a deadline is on the line, it doesn&apos;t matter whose
+                  fault the delay is: late is still late. I try to stay adaptable, take things as they are, and
+                  change the situation when I can.
+                </p>
+                <p>
+                  Much of my character was shaped before I wrote any code. At Fire Mountain Scout Camp I went
+                  from Staff in Training in 2016 to teaching merit badges in 2017 and leading five staff as
+                  Outdoor Skills Director in 2019, at a camp serving 200 to 300 Scouts a week. I then served a
+                  full-time mission in the Kansas Wichita Mission from 2019 to 2021, where I planned my own
+                  schedule, set goals and worked closely with a companion in six different areas. After that
+                  I worked at Walton Beverage, picking and stacking high-volume beverage orders and returning
+                  during school breaks when the warehouse was short-staffed. Since January 2025 I have delivered
+                  for Amazon through Rainier Rapids in a Rivian electric van, completing 120 to 200 stops a
+                  shift. I was named Driver of the Month and promoted to driver trainer, where I coach new
+                  hires on safety and route execution. I started that job while finishing my degree online.
+                </p>
+                <p>
+                  In software, I like projects that solve real problems for real people. I served as Scrum
+                  Master and Product Owner on a multi-semester team project for a pet grooming business,
+                  connecting the app and its database to Square. I built and launched Steaming Detail, a
+                  booking site, and moved it from AWS Amplify to Vercel and Supabase to cut hosting costs. I
+                  built Receipt Tracker, an app that turns photos of receipts into structured data. My
+                  strongest languages are C#, C++ and Python. React and Next.js are newer to me, and I am
+                  still growing in them. My Pong&sup2; prototype taught me to settle a project&apos;s structure
+                  before building features on top of it.
+                </p>
+                <p>
+                  Away from the keyboard I love working on cars. I have replaced brakes on five vehicles, from
+                  a 2013 Ford Taurus to a 1997 Ford F-150, and once changed spark plugs in an auto parts store
+                  parking lot to get home safely over the Cascades. I enjoy doing things with my hands, and I
+                  find the same satisfaction in a finished repair as in a finished feature.
+                </p>
+                <p>
+                  I want to keep learning how software is designed from the first idea through to working
+                  code, and how teams build it together. I also enjoy automating repetitive work. I am looking
+                  for application and full-stack development roles, I am based in Washington, and I am willing
+                  to relocate. If you are building a team that values reliability, curiosity and good people,
+                  I would like to talk.
+                </p>
+              </>
+            }
+          >
             <p>
-              I earned my B.S. in Software Engineering from BYU–Idaho in July 2026. I work in C++, C# and
-              Python, with a foundation in object-oriented design, data structures and Agile and DevOps
-              practice.
+              I&apos;m a software engineer who takes real satisfaction in work done well, especially work that
+              makes someone&apos;s life simpler. I earned my B.S. in Software Engineering from BYU&ndash;Idaho
+              in July 2026, and I work mostly in C#, C++ and Python, with React and Next.js on the web.
             </p>
             <p>
-              I designed, built and launched a React and Next.js booking site as a portfolio project, and
-              worked on a multi-semester team project for a real pet grooming business, where I connected the
-              app and database to Square. My other work has been safety-focused and deadline-driven, and has
-              included training and leading others.
+              I&apos;m an Eagle Scout, and I try to live by the Scout Oath and Law as much as I can:
+              trustworthy, helpful, loyal, and prepared. I want to be respectable, hardworking and
+              adaptable, and I want the people I work with to be glad I&apos;m on their team.
             </p>
-          </div>
+          </ReadMore>
         </Section>
 
 
@@ -154,6 +201,8 @@ Projects Section
               
               name="This portfolio"
               meta="Next.js, Tailwind CSS, GitHub Pages"
+              href="https://mcclainlindsay.com"
+              linkLabel="Visit mcclainlindsay.com"
               github="https://github.com/Rerun258/McClainLindsay"
               shortDescription="The site you're reading, built with Next.js and Tailwind CSS and hosted on GitHub Pages."
               longDescription="I built this portfolio as a statically exported Next.js site styled with Tailwind CSS. The content is split into reusable React components, and a GitHub Actions workflow builds and publishes the site to GitHub Pages whenever I push changes."
